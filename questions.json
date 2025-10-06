@@ -1,0 +1,232 @@
+{
+  "heading": "Sets and venn diagram",
+  "topics": [
+    {
+      "heading": "Sets and venn diagram",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Observe the Venn diagram below. Which of the following represents the elements of A but not B?<br><img width='40%' src='./assests/images/question/1.png'>",
+    "options": [
+      { "text": "{3, 5, 7}" },
+      { "text": "{1, 2, 4}" },
+      { "text": "{1, 8, 9}" },
+      { "text": "NONE OF THESE" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "How many elements are in A and B both?<br><img width='40%' src='./assests/images/question/2.png'>",
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "Based on the Venn diagram, which set represents the whole set ξ but not in A?<br><img width='40%' src='./assests/images/question/3.png'>",
+    "options": [
+      { "text": "{g, h}" },
+      { "text": "{a, b, c, g, h}" },
+      { "text": "{d, e, f, g, h}" },
+      { "text": "{a, b, c, g, h}" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Let the universal set be U = {a, b, c, d, e, f, g, h, i, j}.<br> Let A = {a, b, c, d, e} and <br>B = {c, d, e, f, g}.<br> Find the set of alphabets which are in B but not in A.",
+    "options": [
+      { "text": "{c, d, e}" },
+      { "text": "{f, g}" },
+      { "text": "{c, d, e, f, g}" },
+      { "text": "{a, b, c}" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "From the below Venn diagram, which people are in all the three sets: S, T and V?<br><img width='40%' src='./assests/images/question/4.png'>",
+    "options": [
+      { "text": "None" },
+      { "text": "Mia" },
+      { "text": "Ali, Aina, Penny" },
+      { "text": "Penny, Sara" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "From the below Venn diagram, which people are in the set T but not in S?<br><img width='40%' src='./assests/images/question/5.png'>",
+    "options": [
+      { "text": "No one" },
+      { "text": "John, Mia" },
+      { "text": "Ali, Aina, Penny" },
+      { "text": "Penny, Sara" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "A survey was done in a locality.<br><img width='40%' src='./assests/images/question/6.png'><br> Write the number of people with black hair.",
+    "options": [
+      { "text": "3" },
+      { "text": "7" },
+      { "text": "10" },
+      { "text": "15" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "A survey was done in a locality.<br><img width='40%' src='./assests/images/question/7.png'><br> Write the number of people with black hair but not with hooded eyes.",
+    "options": [
+      { "text": "3" },
+      { "text": "7" },
+      { "text": "10" },
+      { "text": "15" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Customers at a tea shop can choose sugar and milk in their tea. The Venn diagram below shows customer choices.<br><img width='40%' src='./assests/images/question/8.png'><br> How many customers have their tea without sugar and honey?",
+    "options": [
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "12" },
+      { "text": "22" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Customers at a tea shop can choose sugar and milk in their tea. The Venn diagram below shows customer choices.<br><img width='40%' src='./assests/images/question/9.png'><br> How many customers have their tea with both sugar and honey?",
+    "options": [
+      { "text": "2" },
+      { "text": "4" },
+      { "text": "12" },
+      { "text": "14" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": "A group of 140 people were surveyed about their entertainment habits.<br> 15 people neither watch movies nor listen to podcasts. <br>80 people listen to podcasts.<br> 53 people do both.<br> How many people watch movies?",
+    "options": [
+      { "text": "78" },
+      { "text": "88" },
+      { "text": "60" },
+      { "text": "98" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "Liam surveys 48 people about their pets. 19 own a rabbit, 18 own a cat, and 9 own both.<br> Choose the correct representation of this information in a Venn diagram.",
+    "options": [
+      { "image": "./assests/images/option/1.png" },
+            { "image": "./assests/images/option/2.png" },
+            { "image": "./assests/images/option/3.png" },
+            { "image": "./assests/images/option/4.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Which of the following is present in all the three sets A, B and C?<br><img width='40%' src='./assests/images/question/10.png'>",
+    "options": [
+      { "text": "6" },
+      { "text": "6, 11, 3, 5, 7" },
+      { "text": "3, 5, 7" },
+      { "text": "No number is present in all the three sets" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": "At the canteen people bought tea and coffee. The Venn diagram below shows the numbers.<br><img width='40%' src='./assests/images/question/11.png'> <br>The total number of people that went to the canteen is 30. How many people bought both?",
+    "options": [
+      { "text": "1" },
+      { "text": "4" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "There are 60 farms, growing either corn or soybeans.<br> ⅔ of the farms grow corn.<br> 5 farms grow both.<br> 6 farms grow neither.<br> How many farms grow soybeans but not corn?",
+    "options": [
+      { "text": "9" },
+      { "text": "13" },
+      { "text": "15" },
+      { "text": "12" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Set A = {novels, biographies, comics, magazines} <br>Set B = {magazines, newspapers, comics, journals}. <br>Which of the following set represents all the elements of A and all the elements of B?",
+    "options": [
+      { "text": "{novels, biographies, comics, magazines, newspapers, journals}" },
+      { "text": "{comics, magazines}" },
+      { "text": "{biographies, newspapers, journals}" },
+      { "text": "{novels, biographies, comics, newspapers}" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Which of the following numbers will come in the shaded region? <br>3, 4, 6, 9, 19, 24, 29<br><img width='40%' src='./assests/images/question/12.png'>",
+    "options": [
+      { "text": "3, 6" },
+      { "text": "4, 6, 19, 24" },
+      { "text": "4, 6, 9, 29" },
+      { "text": "None of these" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": "If:<br> A = The set of even numbers less than 10<br> B = The set of odd numbers from 5 to 15<br>Then, which numbers are in both A and B?",
+    "options": [
+      { "text": "0" },
+      { "text": "3, 5, 7, 9" },
+      { "text": "5, 7, 9, 15" },
+      { "text": "No number" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 19,
+    "question": "Place these values onto the given Venn diagram and use your diagram to find the number of elements in the shaded region.<br> Universal set: {1,2,3,4,5}.<br> T = triangular numbers, P = prime numbers.<br><img width='40%' src='./assests/images/question/14.png'>",
+    "options": [
+      { "text": "2" },
+      { "text": "6" },
+      { "text": "4" },
+      { "text": "7" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Which set of objects is represented by the Venn diagram below?<br><img width='40%' src='./assests/images/question/13.png'>",
+    "options": [
+      { "image": "./assests/images/option/5.png" },
+            { "image": "./assests/images/option/6.png" },
+            { "image": "./assests/images/option/7.png" },
+            { "image": "./assests/images/option/8.png" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
