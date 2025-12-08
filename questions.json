@@ -206,7 +206,7 @@
     "questionNo": 19,
     "question": "Place these values onto the given Venn diagram and use your diagram to find the number of elements in the shaded region.<br> Universal set: {1,2,3,4,5}.<br> T = triangular numbers, P = prime numbers.<br><img width='40%' src='./assests/images/question/14.png'>",
     "options": [
-      { "text": "2" },
+      { "text": "3" },
       { "text": "6" },
       { "text": "4" },
       { "text": "7" }
@@ -230,3 +230,4 @@
     }
   ]
 }
+
