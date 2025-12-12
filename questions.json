@@ -162,7 +162,7 @@
     "questionNo": 15,
     "question": "There are 60 farms, growing either corn or soybeans.<br> ⅔ of the farms grow corn.<br> 5 farms grow both.<br> 6 farms grow neither.<br> How many farms grow soybeans but not corn?",
     "options": [
-      { "text": "9" },
+      { "text": "14" },
       { "text": "13" },
       { "text": "15" },
       { "text": "12" }
@@ -230,4 +230,5 @@
     }
   ]
 }
+
 
